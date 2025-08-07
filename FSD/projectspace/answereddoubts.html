@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Answered Doubts</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-image: url(./or.jpg);
+      
+      
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      background-color: white;
+      border-bottom: 2px solid #d0e7ff;
+    }
+
+    .header h1 {
+      font-size: 22px;
+      margin: 0;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logout-btn {
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    .sidebar {
+      width: 220px;
+      background-color: #ffffff;
+      border-right: 2px solid #d0e7ff;
+      padding-top: 20px;
+      height: 100vh;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 25px;
+      color: #1c2b40;
+      text-decoration: none;
+    }
+
+    .sidebar a.active {
+      background-color: #d6eaff;
+      font-weight: bold;
+      border-left: 5px solid #3793f3;
+    }
+
+    .main {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .main h2 {
+      font-size: 26px;
+      margin-bottom: 30px;
+      color: #1c2b40;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+      padding: 30px 35px;
+      position: relative;
+      margin-bottom: 40px;
+    }
+
+    .badge {
+      position: absolute;
+      top: 20px;
+      right: 30px;
+      background-color: #b3f0c4;
+      color: #05630d;
+      padding: 7px 20px;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .question-title {
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #1c2b40;
+    }
+
+    .question-body {
+      margin-bottom: 12px;
+      color: #3f4f63;
+    }
+
+    .meta {
+      color: #6b7c93;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    .divider {
+      border-top: 1px solid #e0e8f0;
+      margin-bottom: 20px;
+    }
+
+    .answer-label {
+      font-weight: 600;
+      margin-bottom: 8px;
+      color: #1c2b40;
+    }
+
+    .answer-box {
+      background-color: #f5f9fc;
+      padding: 15px 20px;
+      border-radius: 10px;
+      border-left: 5px solid #3793f3;
+      font-size: 15px;
+      color: #2a3d52;
+      white-space: pre-wrap;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>ClarifyMe - Faculty Portal</h1>
+    <div class="header-right">
+      <span>Welcome, Hasmitha M</span>
+      <button class="logout-btn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <a href="#">Dashboard</a>
+      <a href="#">Pending Doubts</a>
+      <a href="#" class="active">Answered Doubts</a>
+    </div>
+
+    <div class="main">
+      <h2>Answered Doubts</h2>
+
+      <div class="card">
+        <div class="badge">ANSWERED</div>
+        <div class="question-title">calculus</div>
+        <div class="question-body">what is derivative of x square?</div>
+        <div class="meta">
+          Asked by: hasmitha M &nbsp;&nbsp;&nbsp; Posted: 5/6/2025
+        </div>
+        <div class="divider"></div>
+        <div class="answer-label">Answer by Ms.poornima:</div>
+        <div class="answer-box">
+          the answer will be 2x.
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

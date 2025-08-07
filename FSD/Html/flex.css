@@ -1,0 +1,53 @@
+.parent{
+    width: 500px;
+    height: 500px;
+    display: grid;
+    grid-template-rows: 1fr 1fr 1fr;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    position: relative;
+    
+}
+.class1,.class2,.class3,.class4,.class5,.class6{
+    width: 90%;
+    height: 90%;
+    font-size: 60px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+.class1{
+    background-color: red;
+    justify-self: center;
+    align-self: center;
+}
+.class2{
+    background-color: black;
+    justify-self:center;
+    align-self:center;
+}
+.class3{
+    background-color: brown;
+    justify-self: center;
+    align-self: center;
+}
+.class4{
+    background-color: orange;
+    justify-self: center;
+    align-self: center;
+}
+.class5{
+    background-color: green;
+    justify-self: center;
+    align-self: center;
+}
+.class6{
+    background-color: crimson;
+    justify-self: center;
+    align-self: center;
+}

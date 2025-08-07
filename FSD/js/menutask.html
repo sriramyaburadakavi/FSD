@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+<style>
+body {
+  background-color: white;
+}
+.mobile-options {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100svh;
+  background-color:yellow;
+  
+  transition: left 0.5s ease-out;
+}
+.mobile-options div {
+  border-bottom: 2px solid white;
+  color: black;
+  padding: 30px;
+  font-size: 24px;
+  cursor: pointer;
+  align-items: right;
+}
+.mobile-options div:hover {
+  background-color: pink;
+  border-radius: 10px;
+  text-align: center;
+}
+.mobile-options span {
+  width: fit-content;
+  color:black;
+}
+.mobile-options span:hover{
+   background-color: white;
+    cursor: pointer;
+}
+
+</style>
+</head>
+<body>
+<button onclick="opens()">open menu</button>
+<div class="mobile-options">
+  <span onclick="closes()">&times;</span>
+  <div>Home</div>
+  <div>Contact</div>
+  <div>services</div>
+  <div>price</div>
+</div>
+<script>
+function closes() {
+  document.getElementsByClassName("mobile-options")[0].style.left = "-200px";
+}
+function opens() {
+  document.getElementsByClassName("mobile-options")[0].style.left = "0px";
+}
+</script>
+</body>
+</html>

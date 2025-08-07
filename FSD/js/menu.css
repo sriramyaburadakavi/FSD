@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+}
+.mobile-options{
+    width:200px;
+    height: 100svh;
+    transition: left 0.5s ease-out;
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    background-color: rgb(58, 58, 58);
+    padding: 10px;
+    top: 0px;
+    left:-250px;
+}
+.mobile-options div {
+    font-size: 24px;
+    padding: 13px;
+    border-bottom: 1px solid black;
+    border-radius: 5px;
+    color: white;
+    
+    
+} 
+.mobile-options div:hover{
+    background-color: #686767;
+    cursor: pointer;
+    left:-250px;
+}
+.clos{
+    text-align: end;
+    font-size: 30px;
+    color: white;
+    cursor: pointer;
+}
+.menu{
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Grid with Movable Image</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+
+    input, button {
+      margin: 5px;
+      padding: 8px;
+    }
+
+    table {
+      margin-top: 20px;
+      border-collapse: collapse;
+    }
+
+    td {
+      width: 60px;
+      height: 60px;
+      border: 1px solid black;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    img {
+      width: 60px;
+      height: 60px;
+    }
+
+    .btns {
+      margin-top: 10px;
+    }
+
+    .btns button {
+      margin: 3px;
+    }
+  </style>
+</head>
+<body>
+
+  <input type="number" id="rows" placeholder="Enter rows" />
+  <input type="number" id="cols" placeholder="Enter columns" />
+  <button onclick="createTable()">Create Table</button>
+
+  <div id="tableContainer"></div>
+
+  <script>
+    let currentRow = 0;
+    let currentCol = 0;
+    let totalRows = 0;
+    let totalCols = 0;
+
+    function createTable() {
+      const container = document.getElementById("tableContainer");
+      totalRows = parseInt(document.getElementById("rows").value);
+      totalCols = parseInt(document.getElementById("cols").value);
+
+      if (totalRows < 2 || totalCols < 1) {
+        container.innerHTML = "<p>Enter valid rows (min 2) and columns.</p>";
+        return;
+      }
+
+      currentRow = 0;
+      currentCol = 0;
+
+      let tableHTML = "<table>";
+      for (let i = 0; i < totalRows; i++) {
+        tableHTML += "<tr>";
+        for (let j = 0; j < totalCols; j++) {
+          const id = `cell-${i}-${j}`;
+          tableHTML += `<td id="${id}"></td>`;
+        }
+        tableHTML += "</tr>";
+      }
+      tableHTML += "</table>";
+
+      // Add control buttons
+      tableHTML += `
+        <div class="btns">
+          <button onclick="move('top')">Top</button>
+          <button onclick="move('bottom')">Bottom</button>
+          <button onclick="move('left')">Left</button>
+          <button onclick="move('right')">Right</button>
+        </div>
+      `;
+
+      container.innerHTML = tableHTML;
+
+      // Add the image to the first cell
+      const img = document.createElement("img");
+      img.src = "bubu1.jpg"; // You can replace this with your image URL
+      document.getElementById("cell-0-0").appendChild(img);
+    }
+
+    function move(direction) {
+      const img = document.querySelector("img");
+      const currentCell = document.getElementById(`cell-${currentRow}-${currentCol}`);
+      if (currentCell) currentCell.innerHTML = "";
+
+      if (direction === "top" && currentRow > 0) currentRow--;
+      else if (direction === "bottom" && currentRow < totalRows - 1) currentRow++;
+      else if (direction === "left" && currentCol > 0) currentCol--;
+      else if (direction === "right" && currentCol < totalCols - 1) currentCol++;
+
+      const newCell = document.getElementById(`cell-${currentRow}-${currentCol}`);
+      if (newCell) newCell.appendChild(img);
+    }
+  </script>
+</body>
+</html>

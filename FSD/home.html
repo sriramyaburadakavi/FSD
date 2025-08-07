@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ClarifyMe - Home</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+
+    header {
+      background-color: navy;
+      color: white;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 24px;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 6px 12px;
+      border-radius: 4px;
+      transition: background-color 0.3s;
+    }
+
+    nav a:hover {
+      background-color: #555;
+    }
+
+    .main {
+      margin-top: 40px;
+    }
+
+    .box {
+      display: inline-block;
+      text-align: left;
+      padding: 20px;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background: #f9f9f9;
+    }
+
+    .button-group {
+      margin-top: 20px;
+    }
+
+    .button-group a {
+      display: inline-block;
+      margin: 10px;
+      padding: 10px 15px;
+      background-color: navy;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ClarifyMe</h1>
+    <nav>
+      <a href="home.html">Home</a>
+      <a href=".html">Ask Doubt</a>
+      <a href="doubt.html">My Doubts</a>
+      <a href="logout.html">Logout</a>
+    </nav>
+  </header>
+
+  <div class="main">
+    <h2>Welcome, Student!</h2>
+    <div class="box">
+      <h3>Recent Activities</h3>
+      <ul>
+        <li>Python Essentials</li>
+        <li>HTML Exercise</li>
+        <li>CSS Exercise</li>
+        <li>JavaScript Exercise</li>
+      </ul>
+    </div>
+
+    <div class="button-group">
+      <a href="ask-doubt.html">Post New Doubt</a>
+      <a href="recently-answered.html">View Recently Answered</a> <!-- Changed to recent.html -->
+    </div>
+  </div>
+</body>
+</html>

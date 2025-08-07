@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login/Register</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: #f0f2f5;
+    }
+
+    .container {
+      position: relative;
+      width: 800px;
+      max-width: 90%;
+      height: 500px;
+      background: white;
+      border-radius: 20px;
+      overflow: hidden;
+      display: flex;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .forms {
+      position: absolute;
+      width: 200%;
+      height: 100%;
+      display: flex;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .form-container {
+      width: 50%;
+      padding: 40px;
+    }
+
+    .form-container h2 {
+      margin-bottom: 20px;
+      font-size: 24px;
+    }
+
+    .form-container input {
+      width: 100%;
+      margin: 10px 0;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    .form-container button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 10px;
+      border: none;
+      border-radius: 8px;
+      background: #4a90e2;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .side-panel {
+      position: absolute;
+      width: 50%;
+      height: 100%;
+      background: #4a90e2;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      transition: transform 0.5s ease-in-out;
+    }
+
+    .side-panel h2 {
+      font-size: 26px;
+      margin-bottom: 10px;
+    }
+
+    .side-panel p {
+      font-size: 16px;
+      margin-bottom: 20px;
+    }
+
+    .side-panel button {
+      padding: 10px 20px;
+      background: white;
+      color: #4a90e2;
+      border-radius: 20px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .container.active .forms {
+      transform: translateX(-50%);
+    }
+
+    .container.active .side-panel {
+      transform: translateX(100%);
+    }
+
+    /* --- MOBILE (vertical layout) --- */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        height: 600px;
+      }
+
+      .forms {
+        flex-direction: column;
+        width: 100%;
+        height: 200%;
+        transition: transform 0.5s ease-in-out;
+      }
+
+      .form-container {
+        width: 100%;
+        height: 50%;
+      }
+
+      .side-panel {
+        display: none;
+      }
+
+      .container.active .forms {
+        transform: translateY(-50%);
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container" id="container">
+  <!-- Side panel for large screens -->
+  <div class="side-panel" id="sidePanel">
+    <h2>Hello, Welcome!</h2>
+    <p>Don't have an account?</p>
+    <button id="registerBtn">Register</button>
+    <br />
+    <p>Already have an account?</p>
+    <button id="loginBtn">Login</button>
+  </div>
+
+  <!-- Login/Register Forms -->
+  <div class="forms" id="forms">
+    <div class="form-container" id="loginForm">
+      <h2>Sign In</h2>
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button>Login</button>
+    </div>
+
+    <div class="form-container" id="registerForm">
+      <h2>Create Account</h2>
+      <input type="text" placeholder="Username" />
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button>Register</button>
+    </div>
+  </div>
+</div>
+
+<script>
+  const container = document.getElementById('container');
+  const registerBtn = document.getElementById('registerBtn');
+  const loginBtn = document.getElementById('loginBtn');
+
+  registerBtn.addEventListener('click', () => {
+    container.classList.add('active');
+  });
+
+  loginBtn.addEventListener('click', () => {
+    container.classList.remove('active');
+  });
+</script>
+
+</body>
+</html>

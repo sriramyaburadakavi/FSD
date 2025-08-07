@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Faculty Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+       background-image: url(./or.jpg);
+      
+    }
+
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: white;
+      padding: 15px 30px;
+      border-bottom: 2px solid #d0e7ff;
+    }
+
+    .header h1 {
+      margin: 0;
+      font-size: 22px;
+      color: #1c2b40;
+    }
+
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .logout-btn {
+      background-color: #e74c3c;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .container {
+      display: flex;
+    }
+
+    .sidebar {
+      width: 220px;
+      background-color: #ffffff;
+      border-right: 2px solid #d0e7ff;
+      padding-top: 20px;
+      height: 100vh;
+    }
+
+    .sidebar a {
+      display: block;
+      padding: 12px 25px;
+      color: #1c2b40;
+      text-decoration: none;
+    }
+
+    .sidebar a.active {
+      background-color: #d6eaff;
+      font-weight: bold;
+      border-left: 5px solid #3793f3;
+    }
+
+    .main {
+      flex: 1;
+      padding: 40px;
+    }
+
+    .main h2 {
+      margin-bottom: 30px;
+      font-size: 26px;
+      color: #1c2b40;
+    }
+
+    .card-container {
+      display: flex;
+      gap: 30px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background-color: white;
+      flex: 1;
+      min-width: 220px;
+      padding: 30px;
+      border-radius: 12px;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.05);
+      border-left: 5px solid #3793f3;
+      text-align: center;
+    }
+
+    .card h1 {
+      font-size: 36px;
+      margin: 0;
+      color: #3793f3;
+    }
+
+    .card p {
+      margin-top: 10px;
+      font-size: 16px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>ClarifyMe - Faculty Portal</h1>
+    <div class="header-right">
+      <span>Welcome, Ms. poornima</span>
+      <button class="logout-btn">Logout</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="sidebar">
+      <a href="#" class="active">Dashboard</a>
+      <a href="#">Pending Doubts</a>
+      <a href="#">Answered Doubts</a>
+    </div>
+
+    <div class="main">
+      <h2>Faculty Dashboard</h2>
+      <div class="card-container">
+        <div class="card">
+          <h1>1</h1>
+          <p>Total Questions</p>
+        </div>
+        <div class="card">
+          <h1>1</h1>
+          <p>Questions Answered</p>
+        </div>
+        <div class="card">
+          <h1>0</h1>
+          <p>Pending Questions</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

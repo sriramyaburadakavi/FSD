@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: gainsboro;
+}
+
+.header {
+  display: flex;
+  left: 20%;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.flipkart-text {
+  font-size: 24px;
+  font-weight: bold;
+  color: #2874f0;
+}
+
+.explore-plus {
+  font-size: 12px;
+  color: #f9a825;
+}
+
+.plus {
+  color: #2874f0;
+}
+
+.search-box {
+  flex: 1;
+  margin: 0 20px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 10px 15px;
+  border: 1px solid #ccc;
+  border-radius: 2px;
+  font-size: 14px;
+}
+
+.header-links {
+  display: flex;
+  align-items: center;
+}
+
+.header-links a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-size: 14px;
+}
+.gparent{
+    width: 500px;
+    height: 100svh;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.parent{
+    display: grid;
+    align-items: center;
+    justify-content: center;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr ifr;
+    flex-wrap: wrap;
+    border: 1px solid black;
+    position: relative;
+}
+.class1,.class2,.class3,.class4{
+    width: 90%;
+    height: 90%;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+.class1{
+    background-color:white;
+    justify-self: center;
+    align-self: center;
+}
+.class2{
+    background-color:white;
+    justify-self:center;
+    align-self:center;
+}
+.class3{
+    background-color:white;
+    justify-self: center;
+    align-self: center;
+}
+.class4{
+    background-color: white;
+    justify-self: center;
+    align-self: center;
+}

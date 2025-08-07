@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Timer</title>
+    <link rel="stylesheet" href="timer.css">
+</head>
+<body>
+    <div class="clock">
+        <div class="min"></div>
+        <div class="sec"></div>
+    </div>
+    
+    <script >
+     var time = 600;
+     setInterval(function() {
+        time=time-1;
+        console.log(parseInt(time/60 ,":", time%60))
+        document.getElementsByClassName("minutes")[0].innerText=parseInt(time/60);
+        document.getElementsByClassName("seconds")[0].innerText=(time%60);
+    },1000);
+    </script>
+</body>
+</html>
